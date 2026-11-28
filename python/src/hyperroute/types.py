@@ -922,6 +922,7 @@ class RunReport(TypedDict):
     reason: NotRequired[str | None]
     comment: NotRequired[str | None]
     satisfied: NotRequired[bool | None]
+    error_text: NotRequired[str | None]
 
 class RunRequest(TypedDict):
     items: NotRequired[list[RunItem]]

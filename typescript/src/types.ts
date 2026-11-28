@@ -1034,6 +1034,7 @@ export interface RunReport {
   reason?: string | null;
   comment?: string | null;
   satisfied?: boolean | null;
+  error_text?: string | null;
 }
 
 export interface RunRequest {

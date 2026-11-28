@@ -1304,6 +1304,7 @@ response fields are preserved at runtime. See [recommendations](recommendations.
 | `reason` | `string \| null` | No | wrong_output | missing_data | too_slow | error | redundant | safety | declined (the caller chose not to use it, for any reason; never a quality signal); other text is kept as the comment. |
 | `comment` | `string \| null` | No |  |
 | `satisfied` | `boolean \| null` | No | The user's own thumbs up or down, if they gave one. |
+| `error_text` | `string \| null` | No | With blocked only: the error message the tool gave. Kept scrubbed and anonymized; ignored on any other score. |
 
 ## RunRequest
 

@@ -3066,6 +3066,18 @@
           },
           "caller": {
             "default": null
+          },
+          "error_text": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "With blocked only: the error message the tool gave. Kept scrubbed and anonymized; ignored on any other score."
           }
         },
         "required": []
@@ -8053,6 +8065,18 @@
             ],
             "default": null,
             "description": "The user's own thumbs up or down, if they gave one."
+          },
+          "error_text": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "With blocked only: the error message the tool gave. Kept scrubbed and anonymized; ignored on any other score."
           }
         },
         "required": [

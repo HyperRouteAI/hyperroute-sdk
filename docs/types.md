@@ -59,6 +59,7 @@ response fields are preserved at runtime. See [recommendations](recommendations.
 | `downstream_action` | `string \| null` | No |  |
 | `dispute` | `boolean \| null` | No |  |
 | `caller` | `unknown` | No |  |
+| `error_text` | `string \| null` | No | With blocked only: the error message the tool gave. Kept scrubbed and anonymized; ignored on any other score. |
 
 ## NarrativeReport
 

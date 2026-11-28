@@ -44,6 +44,7 @@ export interface ReportOutcomeRequest {
   downstream_action?: string | null;
   dispute?: boolean | null;
   caller?: unknown;
+  error_text?: string | null;
 }
 
 export interface NarrativeReport {

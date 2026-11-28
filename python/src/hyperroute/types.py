@@ -44,6 +44,7 @@ class ReportOutcomeRequest(TypedDict):
     downstream_action: NotRequired[str | None]
     dispute: NotRequired[bool | None]
     caller: NotRequired[Any]
+    error_text: NotRequired[str | None]
 
 class NarrativeReport(TypedDict):
     session_id: NotRequired[str | None]

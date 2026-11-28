@@ -3066,6 +3066,18 @@
           },
           "caller": {
             "default": null
+          },
+          "error_text": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "With blocked only: the error message the tool gave. Kept scrubbed and anonymized; ignored on any other score."
           }
         },
         "required": []

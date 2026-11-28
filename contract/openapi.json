@@ -8029,7 +8029,7 @@
               }
             ],
             "default": null,
-            "description": "wrong_output | missing_data | too_slow | error | redundant | safety; other text is kept as the comment."
+            "description": "wrong_output | missing_data | too_slow | error | redundant | safety | declined (the caller chose not to use it, for any reason; never a quality signal); other text is kept as the comment."
           },
           "comment": {
             "anyOf": [

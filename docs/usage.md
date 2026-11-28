@@ -103,7 +103,8 @@ result was wrong, in `reports` on your next `run`, addressed `<run>/<n>`. A `use
 report reopens that item: the response carries the next tool's result, or the item handed back,
 as an extra item whose `reopens` names it. A `blocked` report on a `do_yourself` item reopens it too:
 the next tool you can run, else the item handed back with where to look instead, and after a second
-`blocked` a `no_tool` item that ends it. `ranking({"run": ..., "item": n})` returns the stored
+`blocked` a `no_tool` item that ends it. Report `blocked` with reason `declined` when you or your user won't do a `do_yourself` item
+yourself, for any reason: it reopens the same way and never counts against a tool. `ranking({"run": ..., "item": n})` returns the stored
 ranking behind an item as text; with `"evidence": true` it returns JSON with the probes behind the
 top rows. Runs are kept for 24 hours; a report on an item no longer kept gets its own line in `text`.
 

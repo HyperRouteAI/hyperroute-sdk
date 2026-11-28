@@ -1301,7 +1301,7 @@ response fields are preserved at runtime. See [recommendations](recommendations.
 | `session_id` | `string \| null` | No | Or the route's session id, with tool_id. |
 | `tool_id` | `string \| null` | No |  |
 | `score` | `"full" \| "partial" \| "useless" \| "not_used" \| "blocked"` | Yes | useless or blocked on an item that ran reopens it: the reply carries the next tool's result or the item handed back. blocked on a do_yourself item reopens it too: the next tool, else the item handed back with where to look instead, else no_tool. |
-| `reason` | `string \| null` | No | wrong_output | missing_data | too_slow | error | redundant | safety; other text is kept as the comment. |
+| `reason` | `string \| null` | No | wrong_output | missing_data | too_slow | error | redundant | safety | declined (the caller chose not to use it, for any reason; never a quality signal); other text is kept as the comment. |
 | `comment` | `string \| null` | No |  |
 | `satisfied` | `boolean \| null` | No | The user's own thumbs up or down, if they gave one. |
 

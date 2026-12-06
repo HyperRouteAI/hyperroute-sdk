@@ -978,7 +978,7 @@ export interface ExcludedTools {
 export interface NativeBaseline {
   score: number;
   source: string;
-  tau: number;
+  confidence: number;
   self: boolean;
 }
 

@@ -1236,7 +1236,7 @@ response fields are preserved at runtime. See [recommendations](recommendations.
 |---|---|---|---|
 | `score` | `number` | Yes |  |
 | `source` | `string` | Yes |  |
-| `tau` | `number` | Yes |  |
+| `confidence` | `number` | Yes |  |
 | `self` | `boolean` | Yes |  |
 
 ## OwnToolDecision

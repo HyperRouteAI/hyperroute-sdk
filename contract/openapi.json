@@ -3977,7 +3977,7 @@
           },
           "score": {
             "type": "number",
-            "description": "Observed aggregate score for this probe, on a 0\u20131 scale."
+            "description": "Observed aggregate score for this probe, on a 0–1 scale."
           },
           "redacted": {
             "anyOf": [
@@ -4598,7 +4598,7 @@
                 "type": "null"
               }
             ],
-            "description": "Estimated capability mean on a 0\u20131 scale; null for an unrated private tool."
+            "description": "Estimated capability mean on a 0–1 scale; null for an unrated private tool."
           },
           "variant": {
             "anyOf": [
@@ -4755,7 +4755,7 @@
                 "type": "null"
               }
             ],
-            "description": "Estimated capability mean on a 0\u20131 scale; null for an unrated private tool."
+            "description": "Estimated capability mean on a 0–1 scale; null for an unrated private tool."
           },
           "variant": {
             "anyOf": [
@@ -7721,7 +7721,7 @@
           "source": {
             "type": "string"
           },
-          "tau": {
+          "confidence": {
             "type": "number"
           },
           "self": {
@@ -7731,7 +7731,7 @@
         "required": [
           "score",
           "source",
-          "tau",
+          "confidence",
           "self"
         ],
         "additionalProperties": true

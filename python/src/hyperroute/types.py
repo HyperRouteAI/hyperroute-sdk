@@ -872,7 +872,7 @@ class ExcludedTools(TypedDict):
 class NativeBaseline(TypedDict):
     score: float
     source: str
-    tau: float
+    confidence: float
     self: bool
 
 class OwnToolDecision(TypedDict):

@@ -92,12 +92,12 @@ use can do the item; `connect` lists the steps; run the item again after `onboar
 the top three for your user to pick; send the item again with `tool`), `not_ranked`, and `resend` (a reopened item whose query is no longer
 held: send the step again as a new item with `tool` set to the named tool).
 
-When the best tool needs a key you haven't connected and nothing you can use is within the quality
-margin, the item carries on with the best tool you can use and `better` names the stronger tool:
+When the best tool needs a key you haven't connected and nothing you can use is nearly as good (the
+router is not confident the best is more capable), the item carries on with the best tool you can use and `better` names the stronger tool:
 its `gap` (null when your own tools were never tested on the job, with `untested` true) and its
 `connect` steps. Tell your user, and connect it if they give a key.
 
-When the best tool fails, the next ready tool within the same quality margin runs; `failed` lists
+When the best tool fails, the next ready tool that is nearly as good runs; `failed` lists
 the tools that failed. Report the items whose `report` is `always`, and the others only when the
 result was wrong, in `reports` on your next `run`, addressed `<run>/<n>`. A `useless` or `blocked`
 report reopens that item: the response carries the next tool's result, or the item handed back,

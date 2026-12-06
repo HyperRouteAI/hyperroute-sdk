@@ -85,12 +85,12 @@ class PrivateToolPatch(TypedDict):
 
 class PreferredToolRequest(TypedDict):
     tool: str
-    margin: NotRequired[float | None]
+    confidence: NotRequired[float | None]
     note: NotRequired[str]
     project_id: NotRequired[str | None]
 
 class PreferredToolPatch(TypedDict):
-    margin: NotRequired[float | None]
+    confidence: NotRequired[float | None]
     note: NotRequired[str | None]
 
 class ResultReadRequest(TypedDict):
@@ -263,7 +263,7 @@ class FacetFormField(TypedDict):
 class FacetForm(TypedDict):
     reason: NotRequired[str]
     decidable: NotRequired[bool]
-    decide_margin: NotRequired[float]
+    p_beats_runner_up: NotRequired[float | None]
     shortlist: NotRequired[list[str]]
     fields: NotRequired[list[FacetFormField]]
 
@@ -369,7 +369,7 @@ class LeanRecommendation(TypedDict):
     disclaimer: str
     facet_form: FacetForm | None
     decidable: bool
-    decide_margin: float
+    p_beats_runner_up: float | None
     not_checked: list[str]
     flags: RoutingFlags
     facet_state: FacetState | None
@@ -387,7 +387,7 @@ class FullRecommendation(TypedDict):
     disclaimer: str
     facet_form: FacetForm | None
     decidable: bool
-    decide_margin: float
+    p_beats_runner_up: float | None
     not_checked: list[str]
     flags: RoutingFlags
     facet_state: FacetState | None
@@ -589,7 +589,7 @@ class RegionSuggestions(TypedDict):
 
 class PreferredTool(TypedDict):
     tool_id: str
-    margin: float
+    confidence: float | None
     note: str
     project_id: str
     name: NotRequired[str]
@@ -858,7 +858,8 @@ class PreferredDecision(TypedDict):
     honoured: NotRequired[bool]
     acceptable: NotRequired[bool]
     gap: NotRequired[float]
-    margin: NotRequired[float]
+    p_best_better: NotRequired[float]
+    confidence: NotRequired[float]
     cap_lcb: NotRequired[float]
     threshold: NotRequired[float]
     best: NotRequired[str]

@@ -357,7 +357,7 @@
             }
           }
         },
-        "description": "Route each item on its own and act on its route in one call: the pick runs and its result returns, or the item is handed back, needs a key, or lists choices. A failed pick falls back to the next ready tool within the margin. Text when format is text."
+        "description": "Route each item on its own and act on its route in one call: the pick runs and its result returns, or the item is handed back, needs a key, or lists choices. A failed pick falls back to the next ready tool nearly as good as the best. Text when format is text."
       }
     },
     "/ranking": {
@@ -3361,7 +3361,7 @@
           "tool": {
             "type": "string"
           },
-          "margin": {
+          "confidence": {
             "anyOf": [
               {
                 "type": "number"
@@ -3395,7 +3395,7 @@
       "PreferredToolPatch": {
         "type": "object",
         "properties": {
-          "margin": {
+          "confidence": {
             "anyOf": [
               {
                 "type": "number"
@@ -4387,8 +4387,15 @@
           "decidable": {
             "type": "boolean"
           },
-          "decide_margin": {
-            "type": "number"
+          "p_beats_runner_up": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
           },
           "shortlist": {
             "type": "array",
@@ -4962,8 +4969,15 @@
           "decidable": {
             "type": "boolean"
           },
-          "decide_margin": {
-            "type": "number"
+          "p_beats_runner_up": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
           },
           "not_checked": {
             "type": "array",
@@ -5001,7 +5015,7 @@
           "best",
           "runner_ups",
           "decidable",
-          "decide_margin",
+          "p_beats_runner_up",
           "not_checked",
           "flags",
           "disclaimer",
@@ -5084,8 +5098,15 @@
           "decidable": {
             "type": "boolean"
           },
-          "decide_margin": {
-            "type": "number"
+          "p_beats_runner_up": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
           },
           "not_checked": {
             "type": "array",
@@ -5129,7 +5150,7 @@
           "best",
           "runner_ups",
           "decidable",
-          "decide_margin",
+          "p_beats_runner_up",
           "not_checked",
           "flags",
           "disclaimer",
@@ -6356,8 +6377,15 @@
           "tool_id": {
             "type": "string"
           },
-          "margin": {
-            "type": "number"
+          "confidence": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
           },
           "note": {
             "type": "string"
@@ -6374,7 +6402,7 @@
         },
         "required": [
           "tool_id",
-          "margin",
+          "confidence",
           "note",
           "project_id"
         ],
@@ -7667,7 +7695,10 @@
           "gap": {
             "type": "number"
           },
-          "margin": {
+          "p_best_better": {
+            "type": "number"
+          },
+          "confidence": {
             "type": "number"
           },
           "cap_lcb": {

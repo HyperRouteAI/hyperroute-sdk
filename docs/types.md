@@ -121,7 +121,7 @@ response fields are preserved at runtime. See [recommendations](recommendations.
 | Field | Type | Required | Description |
 |---|---|---|---|
 | `tool` | `string` | Yes |  |
-| `margin` | `number \| null` | No |  |
+| `confidence` | `number \| null` | No |  |
 | `note` | `string` | No |  |
 | `project_id` | `string \| null` | No |  |
 
@@ -129,7 +129,7 @@ response fields are preserved at runtime. See [recommendations](recommendations.
 
 | Field | Type | Required | Description |
 |---|---|---|---|
-| `margin` | `number \| null` | No |  |
+| `confidence` | `number \| null` | No |  |
 | `note` | `string \| null` | No |  |
 
 ## ResultReadRequest
@@ -403,7 +403,7 @@ response fields are preserved at runtime. See [recommendations](recommendations.
 |---|---|---|---|
 | `reason` | `string` | No |  |
 | `decidable` | `boolean` | No |  |
-| `decide_margin` | `number` | No |  |
+| `p_beats_runner_up` | `number \| null` | No |  |
 | `shortlist` | `Array<string>` | No |  |
 | `fields` | `Array<FacetFormField>` | No |  |
 
@@ -533,7 +533,7 @@ response fields are preserved at runtime. See [recommendations](recommendations.
 | `disclaimer` | `string` | Yes |  |
 | `facet_form` | `FacetForm \| null` | Yes |  |
 | `decidable` | `boolean` | Yes |  |
-| `decide_margin` | `number` | Yes |  |
+| `p_beats_runner_up` | `number \| null` | Yes |  |
 | `not_checked` | `Array<string>` | Yes |  |
 | `flags` | `RoutingFlags` | Yes |  |
 | `facet_state` | `FacetState \| null` | Yes |  |
@@ -554,7 +554,7 @@ response fields are preserved at runtime. See [recommendations](recommendations.
 | `disclaimer` | `string` | Yes |  |
 | `facet_form` | `FacetForm \| null` | Yes |  |
 | `decidable` | `boolean` | Yes |  |
-| `decide_margin` | `number` | Yes |  |
+| `p_beats_runner_up` | `number \| null` | Yes |  |
 | `not_checked` | `Array<string>` | Yes |  |
 | `flags` | `RoutingFlags` | Yes |  |
 | `facet_state` | `FacetState \| null` | Yes |  |
@@ -840,7 +840,7 @@ response fields are preserved at runtime. See [recommendations](recommendations.
 | Field | Type | Required | Description |
 |---|---|---|---|
 | `tool_id` | `string` | Yes |  |
-| `margin` | `number` | Yes |  |
+| `confidence` | `number \| null` | Yes |  |
 | `note` | `string` | Yes |  |
 | `project_id` | `string` | Yes |  |
 | `name` | `string` | No |  |
@@ -1216,7 +1216,8 @@ response fields are preserved at runtime. See [recommendations](recommendations.
 | `honoured` | `boolean` | No |  |
 | `acceptable` | `boolean` | No |  |
 | `gap` | `number` | No |  |
-| `margin` | `number` | No |  |
+| `p_best_better` | `number` | No |  |
+| `confidence` | `number` | No |  |
 | `cap_lcb` | `number` | No |  |
 | `threshold` | `number` | No |  |
 | `best` | `string` | No |  |

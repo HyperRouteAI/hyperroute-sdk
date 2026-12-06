@@ -92,13 +92,13 @@ export interface PrivateToolPatch {
 
 export interface PreferredToolRequest {
   tool: string;
-  margin?: number | null;
+  confidence?: number | null;
   note?: string;
   project_id?: string | null;
 }
 
 export interface PreferredToolPatch {
-  margin?: number | null;
+  confidence?: number | null;
   note?: string | null;
 }
 
@@ -296,7 +296,7 @@ export interface FacetFormField {
 export interface FacetForm {
   reason?: string;
   decidable?: boolean;
-  decide_margin?: number;
+  p_beats_runner_up?: number | null;
   shortlist?: Array<string>;
   fields?: Array<FacetFormField>;
 }
@@ -410,7 +410,7 @@ export interface LeanRecommendation {
   disclaimer: string;
   facet_form: FacetForm | null;
   decidable: boolean;
-  decide_margin: number;
+  p_beats_runner_up: number | null;
   not_checked: Array<string>;
   flags: RoutingFlags;
   facet_state: FacetState | null;
@@ -429,7 +429,7 @@ export interface FullRecommendation {
   disclaimer: string;
   facet_form: FacetForm | null;
   decidable: boolean;
-  decide_margin: number;
+  p_beats_runner_up: number | null;
   not_checked: Array<string>;
   flags: RoutingFlags;
   facet_state: FacetState | null;
@@ -659,7 +659,7 @@ export interface RegionSuggestions {
 
 export interface PreferredTool {
   tool_id: string;
-  margin: number;
+  confidence: number | null;
   note: string;
   project_id: string;
   name?: string;
@@ -962,7 +962,8 @@ export interface PreferredDecision {
   honoured?: boolean;
   acceptable?: boolean;
   gap?: number;
-  margin?: number;
+  p_best_better?: number;
+  confidence?: number;
   cap_lcb?: number;
   threshold?: number;
   best?: string;

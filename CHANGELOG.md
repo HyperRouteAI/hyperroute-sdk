@@ -2,6 +2,10 @@
 
 ## 0.1.0 — Unreleased
 
+- Breaking change for preview clients. Recommendations now report `p_beats_runner_up`.
+  Preferred tools and the native baseline use confidence thresholds. See the
+  [migration guide](docs/recommendations.md#confidence-fields).
+
 - Python synchronous and asynchronous clients.
 - TypeScript and JavaScript client for Node.js.
 - Recommendation, execution, feedback, account, credentials, preferences, and tool-management APIs.

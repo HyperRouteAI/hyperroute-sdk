@@ -6,7 +6,8 @@
 node examples/typescript/poll.mjs
 ```
 
-Example output:
+This recording predates the [confidence fields](../../../docs/recommendations.md#confidence-fields).
+Current responses use `p_beats_runner_up` in place of `decide_margin`.
 
 ```json
 {

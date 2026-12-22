@@ -5,6 +5,20 @@ with `TypedDict` definitions in `hyperroute.types`; TypeScript returns an object
 interfaces. The envelope also exposes HTTP status and headers. `format: "text"` explicitly opts
 into a string response.
 
+## Confidence fields
+
+When updating an earlier preview client, use `decidable` for the router's decision.
+The nullable `p_beats_runner_up` gives the probability that the first tool beats the
+runner-up on capability. It replaces `decide_margin`. A missing comparison is
+unknown. Treating it as zero would imply that the first tool is certain to lose.
+
+For preferred tools, use `confidence` in place of `margin`. The router can pass
+over a preferred tool when the probability that the best tool is more capable
+reaches this threshold. The preference decision reports that probability in
+`flags.preferred.p_best_better`. Omit the override to use the router's default.
+The native baseline also reports `confidence` in place of `tau`. Old score gaps
+cannot be converted directly to probabilities.
+
 ## Projections
 
 | Field | `min` | `lean` (default) | `full` |
